@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Оставьте заявку на стол из массива: укажите модель, размеры и контакты, мы пришлём расчёт.">
+  <title>Заявка на стол — Верстак</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body id="top">
+  <a class="visually-hidden-focusable position-absolute p-2 bg-white" href="#main">Перейти к содержимому</a>
+
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg bg-white border-bottom border-2 border-primary" aria-label="Основная навигация">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 text-primary fw-bold" href="index.html">
+          <img src="images/logo.svg" alt="" width="36" height="21">
+          Верстак
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+            <li class="nav-item"><a class="nav-link" href="product.html">Стол «Рейка»</a></li>
+            <li class="nav-item"><a class="nav-link active" href="order.html" aria-current="page">Заявка</a></li>
+            <li class="nav-item"><a class="nav-link" href="delivery.html">Доставка</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="bg-white border-bottom py-4">
+      <div class="container">
+        <nav aria-label="Хлебные крошки">
+          <ol class="breadcrumb mb-3">
+            <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Заявка</li>
+          </ol>
+        </nav>
+        <h1 class="mb-2">Заявка на стол</h1>
+        <p class="lead text-body-secondary mb-0">Расскажите, какой стол нужен. Мы уточним размеры и пришлём расчёт на почту.</p>
+      </div>
+    </div>
+
+    <div class="container py-5">
+      <div class="row g-4">
+        <section class="col-12 col-lg-8" aria-labelledby="form-title">
+          <h2 class="visually-hidden" id="form-title">Форма заявки</h2>
+          <div class="alert alert-info" role="note">Поля без заполнения отправить нельзя: имя, e-mail, телефон и модель обязательны.</div>
+          <form class="card card-body" id="order-form" action="#" method="post" data-demo-form>
+            <div class="row g-3">
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="order-name">Имя</label>
+              <input class="form-control" id="order-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="order-email">E-mail</label>
+              <div class="input-group">
+                <span class="input-group-text">@</span>
+                <input class="form-control" id="order-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="order-phone">Телефон</label>
+              <div class="input-group">
+                <span class="input-group-text">+7</span>
+                <input class="form-control" id="order-phone" name="phone" type="tel" autocomplete="tel-national" placeholder="900 000-00-00" required>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="order-product">Какой стол интересует</label>
+              <select class="form-select" id="order-product" name="product" required>
+                <option value="">Выберите модель</option>
+                <option>Письменный «Рейка»</option>
+                <option>Обеденный «Тополь»</option>
+                <option>Журнальный «Луна»</option>
+                <option>Письменный «Штурман»</option>
+                <option>Барный «Мостик»</option>
+                <option>Раскладной «Трансформер»</option>
+                <option>Нужен другой, расскажу в комментарии</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="order-comment">Комментарий</label>
+              <textarea class="form-control" id="order-comment" name="comment" rows="5" placeholder="Нужные размеры, цвет масла, адрес доставки"></textarea>
+            </div>
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" id="order-agree" name="agree" type="checkbox" required>
+                <label class="form-check-label" for="order-agree">Согласен на обработку персональных данных</label>
+              </div>
+            </div>
+            <div class="col-12 d-flex flex-wrap gap-3">
+              <button class="btn btn-primary" type="submit">Отправить заявку</button>
+              <button class="btn btn-outline-primary" type="reset">Очистить</button>
+            </div>
+            <div class="col-12">
+              <div class="alert alert-success mb-0 d-none" role="status" data-form-message>Спасибо, заявка принята. Ответим на почту в течение рабочего дня.</div>
+            </div>
+            </div>
+          </form>
+        </section>
+
+        <aside class="col-12 col-lg-4" aria-labelledby="note-title">
+          <div class="card aside-note">
+            <div class="card-body">
+              <h2 class="h5" id="note-title">Что будет дальше</h2>
+              <ol>
+                <li>Мы свяжемся с вами и уточним размеры.</li>
+                <li>Пришлём расчёт и образцы масла.</li>
+                <li>После предоплаты 30% запустим стол в работу.</li>
+                <li>Привезём и соберём стол в согласованный день.</li>
+              </ol>
+              <p class="mb-0">Нужна помощь с заполнением? Позвоните: <a href="tel:+74950000000">+7 (495) 000-00-00</a>.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer mt-5 pt-5 pb-4 text-white">
+    <div class="container">
+      <div class="row g-4">
+        <section class="col-12 col-md-6 col-lg-5" aria-labelledby="footer-about">
+          <h2 class="h5 text-white" id="footer-about">Верстак</h2>
+          <p class="mb-0">Столы из массива, которые делают в мастерской под Москвой.</p>
+        </section>
+        <nav class="col-12 col-md-6 col-lg-3" aria-labelledby="footer-links">
+          <h2 class="h5 text-white" id="footer-links">На главной</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a class="link-light" href="index.html#advantages">Преимущества</a></li>
+            <li><a class="link-light" href="index.html#popular">Популярные столы</a></li>
+            <li><a class="link-light" href="index.html#reviews">Отзывы</a></li>
+            <li><a class="link-light" href="index.html#faq">Вопросы и ответы</a></li>
+          </ul>
+        </nav>
+        <section class="col-12 col-lg-4" id="contacts" aria-labelledby="footer-contacts">
+          <h2 class="h5 text-white" id="footer-contacts">Контакты</h2>
+          <address class="mb-0">
+            Москва, ул. Столярная, 12<br>
+            <a class="link-light" href="tel:+74950000000">+7 (495) 000-00-00</a><br>
+            <a class="link-light" href="mailto:hello@verstak.example">hello@verstak.example</a>
+          </address>
+        </section>
+      </div>
+    </div>
+  </footer>
+
+  <a class="btn btn-warning rounded-circle position-fixed bottom-0 end-0 m-4 fw-bold fs-5" style="width:48px;height:48px;z-index:1030" href="#top" aria-label="Наверх">↑</a>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

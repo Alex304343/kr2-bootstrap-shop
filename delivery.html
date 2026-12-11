@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сроки и стоимость доставки столов по Москве и области, условия сборки и уход за столешницей.">
+  <title>Доставка и сборка — Верстак</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body id="top">
+  <a class="visually-hidden-focusable position-absolute p-2 bg-white" href="#main">Перейти к содержимому</a>
+
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg bg-white border-bottom border-2 border-primary" aria-label="Основная навигация">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 text-primary fw-bold" href="index.html">
+          <img src="images/logo.svg" alt="" width="36" height="21">
+          Верстак
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+            <li class="nav-item"><a class="nav-link" href="product.html">Стол «Рейка»</a></li>
+            <li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li>
+            <li class="nav-item"><a class="nav-link active" href="delivery.html" aria-current="page">Доставка</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="bg-white border-bottom py-4">
+      <div class="container">
+        <nav aria-label="Хлебные крошки">
+          <ol class="breadcrumb mb-3">
+            <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Доставка</li>
+          </ol>
+        </nav>
+        <h1 class="mb-2">Доставка и сборка</h1>
+        <p class="lead text-body-secondary mb-0">Привозим стол в собранном виде или собираем на месте. Стоимость зависит от расстояния от МКАД.</p>
+      </div>
+    </div>
+
+    <div class="container py-5">
+      <div class="row g-4">
+        <section class="col-12 col-lg-8" aria-labelledby="zones-title">
+          <h2 id="zones-title">Стоимость и сроки</h2>
+          <div class="table-responsive">
+            <table class="table table-bordered align-middle bg-white">
+              <caption class="caption-top">Условия доставки по зонам</caption>
+              <thead class="table-primary">
+                <tr><th scope="col">Зона</th><th scope="col">Срок</th><th scope="col">Доставка</th><th scope="col">Сборка</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Москва в пределах МКАД</th><td>1–2 дня</td><td>бесплатно</td><td>бесплатно</td></tr>
+                <tr><th scope="row">До 30 км от МКАД</th><td>2–3 дня</td><td>1 500 ₽</td><td>бесплатно</td></tr>
+                <tr><th scope="row">От 30 до 100 км</th><td>3–5 дней</td><td>3 500 ₽</td><td>1 000 ₽</td></tr>
+                <tr><th scope="row">Самовывоз из мастерской</th><td>в день заказа</td><td>0 ₽</td><td>не нужна</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 class="mt-5" id="care">Уход за столом</h2>
+          <p>Протирайте столешницу влажной тканью, а не мокрой. Раз в полгода наносите воск: набор идёт в комплекте. Горячее ставьте на подставку, даже если масло выдерживает 80 °C.</p>
+        </section>
+
+        <aside class="col-12 col-lg-4" aria-labelledby="delivery-note">
+          <div class="card aside-note">
+            <div class="card-body">
+              <h2 class="h5" id="delivery-note">Перед доставкой</h2>
+              <ul>
+                <li>Проверьте ширину дверных проёмов: стол в собранном виде проходит в проём от 80 см.</li>
+                <li>Освободите место для сборки примерно 2 × 2 м.</li>
+                <li>Мы позвоним за час до приезда.</li>
+              </ul>
+              <a class="btn btn-primary" href="order.html">Оставить заявку</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer mt-5 pt-5 pb-4 text-white">
+    <div class="container">
+      <div class="row g-4">
+        <section class="col-12 col-md-6 col-lg-5" aria-labelledby="footer-about">
+          <h2 class="h5 text-white" id="footer-about">Верстак</h2>
+          <p class="mb-0">Столы из массива, которые делают в мастерской под Москвой.</p>
+        </section>
+        <nav class="col-12 col-md-6 col-lg-3" aria-labelledby="footer-links">
+          <h2 class="h5 text-white" id="footer-links">На главной</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a class="link-light" href="index.html#advantages">Преимущества</a></li>
+            <li><a class="link-light" href="index.html#popular">Популярные столы</a></li>
+            <li><a class="link-light" href="index.html#reviews">Отзывы</a></li>
+            <li><a class="link-light" href="index.html#faq">Вопросы и ответы</a></li>
+          </ul>
+        </nav>
+        <section class="col-12 col-lg-4" id="contacts" aria-labelledby="footer-contacts">
+          <h2 class="h5 text-white" id="footer-contacts">Контакты</h2>
+          <address class="mb-0">
+            Москва, ул. Столярная, 12<br>
+            <a class="link-light" href="tel:+74950000000">+7 (495) 000-00-00</a><br>
+            <a class="link-light" href="mailto:hello@verstak.example">hello@verstak.example</a>
+          </address>
+        </section>
+      </div>
+    </div>
+  </footer>
+
+  <a class="btn btn-warning rounded-circle position-fixed bottom-0 end-0 m-4 fw-bold fs-5" style="width:48px;height:48px;z-index:1030" href="#top" aria-label="Наверх">↑</a>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
