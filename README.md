@@ -10,7 +10,7 @@ bootstrap версия
 Студент: **Прищепа Александр Андреевич, ЭФБО-02-25**
 
 
-GitHub Pages ****
+GitHub Pages **https://alex304343.github.io/kr2-bootstrap-shop/**
 
 ## Описание проекта
 
