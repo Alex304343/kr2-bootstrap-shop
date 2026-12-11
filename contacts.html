@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Адрес мастерской, телефон, часы работы и форма обратной связи магазина столов «Верстак».">
+  <title>Контакты — Верстак</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body id="top">
+  <a class="visually-hidden-focusable position-absolute p-2 bg-white" href="#main">Перейти к содержимому</a>
+
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg bg-white border-bottom border-2 border-primary" aria-label="Основная навигация">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 text-primary fw-bold" href="index.html">
+          <img src="images/logo.svg" alt="" width="36" height="21">
+          Верстак
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+            <li class="nav-item"><a class="nav-link" href="product.html">Стол «Рейка»</a></li>
+            <li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li>
+            <li class="nav-item"><a class="nav-link" href="delivery.html">Доставка</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contacts.html" aria-current="page">Контакты</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="bg-white border-bottom py-4">
+      <div class="container">
+        <nav aria-label="Хлебные крошки">
+          <ol class="breadcrumb mb-3">
+            <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Контакты</li>
+          </ol>
+        </nav>
+        <h1 class="mb-2">Контакты</h1>
+        <p class="lead text-body-secondary mb-0">Приезжайте в мастерскую посмотреть столы вживую или напишите нам.</p>
+      </div>
+    </div>
+
+    <div class="container py-5">
+      <div class="row g-4">
+        <section class="col-12 col-lg-8" aria-labelledby="feedback-title">
+          <h2 id="feedback-title">Написать нам</h2>
+          <form class="card card-body" action="#" method="post" data-demo-form>
+            <div class="row g-3">
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="fb-name">Имя</label>
+              <input class="form-control" id="fb-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="fb-email">E-mail</label>
+              <div class="input-group">
+                <span class="input-group-text">@</span>
+                <input class="form-control" id="fb-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="fb-phone">Телефон</label>
+              <div class="input-group">
+                <span class="input-group-text">+7</span>
+                <input class="form-control" id="fb-phone" name="phone" type="tel" autocomplete="tel-national" placeholder="900 000-00-00">
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="fb-topic">Тема обращения</label>
+              <select class="form-select" id="fb-topic" name="topic" required>
+                <option value="">Выберите тему</option>
+                <option>Вопрос по заказу</option>
+                <option>Нестандартный размер</option>
+                <option>Гарантия и ремонт</option>
+                <option>Другое</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="fb-comment">Сообщение</label>
+              <textarea class="form-control" id="fb-comment" name="comment" rows="5" required></textarea>
+            </div>
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" id="fb-agree" name="agree" type="checkbox" required>
+                <label class="form-check-label" for="fb-agree">Согласен на обработку персональных данных</label>
+              </div>
+            </div>
+            <div class="col-12 d-flex flex-wrap gap-3">
+              <button class="btn btn-primary" type="submit">Отправить сообщение</button>
+            </div>
+            <div class="col-12">
+              <div class="alert alert-success mb-0 d-none" role="status" data-form-message>Сообщение отправлено. Мы ответим на почту.</div>
+            </div>
+            </div>
+          </form>
+        </section>
+
+        <aside class="col-12 col-lg-4" aria-labelledby="contacts-note">
+          <div class="card aside-note">
+            <div class="card-body">
+              <h2 class="h5" id="contacts-note">Мастерская и шоурум</h2>
+              <address>
+                Москва, ул. Столярная, 12<br>
+                <a href="tel:+74950000000">+7 (495) 000-00-00</a><br>
+                <a href="mailto:hello@verstak.example">hello@verstak.example</a>
+              </address>
+              <h3 class="h6">Часы работы</h3>
+              <p>Пн–Пт: 10:00–20:00<br>Сб–Вс: 11:00–18:00</p>
+              <p class="mb-0">Хотите заказать стол? <a href="order.html">Заполните заявку</a>.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer mt-5 pt-5 pb-4 text-white">
+    <div class="container">
+      <div class="row g-4">
+        <section class="col-12 col-md-6 col-lg-5" aria-labelledby="footer-about">
+          <h2 class="h5 text-white" id="footer-about">Верстак</h2>
+          <p class="mb-0">Столы из массива, которые делают в мастерской под Москвой.</p>
+        </section>
+        <nav class="col-12 col-md-6 col-lg-3" aria-labelledby="footer-links">
+          <h2 class="h5 text-white" id="footer-links">На главной</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a class="link-light" href="index.html#advantages">Преимущества</a></li>
+            <li><a class="link-light" href="index.html#popular">Популярные столы</a></li>
+            <li><a class="link-light" href="index.html#reviews">Отзывы</a></li>
+            <li><a class="link-light" href="index.html#faq">Вопросы и ответы</a></li>
+          </ul>
+        </nav>
+        <section class="col-12 col-lg-4" id="contacts" aria-labelledby="footer-contacts">
+          <h2 class="h5 text-white" id="footer-contacts">Контакты</h2>
+          <address class="mb-0">
+            Москва, ул. Столярная, 12<br>
+            <a class="link-light" href="tel:+74950000000">+7 (495) 000-00-00</a><br>
+            <a class="link-light" href="mailto:hello@verstak.example">hello@verstak.example</a>
+          </address>
+        </section>
+      </div>
+    </div>
+  </footer>
+
+  <a class="btn btn-warning rounded-circle position-fixed bottom-0 end-0 m-4 fw-bold fs-5" style="width:48px;height:48px;z-index:1030" href="#top" aria-label="Наверх">↑</a>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
