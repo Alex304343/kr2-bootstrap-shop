@@ -159,47 +159,12 @@ h1, h2, h3, h4, h5, h6,
   transform: translateY(-50%);
 }
 
-.plan__dimension {
-  position: absolute;
-  color: rgb(255 255 255 / 85%);
-}
-
-.plan__dimension--width {
-  top: 20%;
-  left: 12%;
-  right: 12%;
-  height: 12px;
-  border: 1px solid currentcolor;
-  border-bottom: 0;
-}
-
-.plan__dimension--height {
-  top: 33%;
-  right: 6%;
-  width: 12px;
-  height: 34%;
-  border: 1px solid currentcolor;
-  border-left: 0;
-}
-
 .plan__label {
   position: absolute;
   padding: 0 0.5rem;
   background: var(--color-plan);
   font-size: 0.85rem;
   white-space: nowrap;
-}
-
-.plan__dimension--width .plan__label {
-  top: -0.8em;
-  left: 50%;
-  transform: translateX(-50%);
-}
-
-.plan__dimension--height .plan__label {
-  top: 50%;
-  right: -10px;
-  transform: translateY(-50%) rotate(90deg);
 }
 
 /*  Подвал  */
